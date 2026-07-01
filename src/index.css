@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#F8FAFC;
+  width:100%;
+  overflow-x:hidden;
+}
+
+html,
+#root{
+  width:100%;
+  min-height:100%;
+}
+@keyframes zoom {
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.animate-zoom{
+
+animation:zoom 8s ease-in-out infinite;
+
+}
