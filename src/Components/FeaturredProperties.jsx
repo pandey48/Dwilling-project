@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import properties from "../data/properties";
+import properties from "../Data/Properties";
 import PropertyCard from "./PropertyCard";
 
 const FeaturedProperties = () => {

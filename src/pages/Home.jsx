@@ -1,5 +1,5 @@
-import Navbar from "../components/Navbar";
-import Hero from "../components/Hero";
+import Navbar from "../Components/Navbar";
+import Hero from "../Components/Hero";
 import FeaturedProperties from "../Components/FeaturredProperties";
 import WhyChooseUs from "../Components/WhyChoose";
 import PropertyCategories from "../Components/PropertyCategories";
